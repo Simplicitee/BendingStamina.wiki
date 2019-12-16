@@ -3,6 +3,8 @@ Bending Stamina has several ways in which abilities can affect a user's stamina.
 
 The different effects bending abilities can have on stamina are `USE`, `CONTINUOUS_USE`, `DECREASE_MAX`, `DECREASE_RECHARGE`, `NONE`, `INCREASE_MAX`, and `INCREASE_RECHARGE`. Each is explained in depth below.
 
+***
+
 ### `USE` Effect
 The ability will attempt to use the specified amount of stamina (`value` in config) to perform the ability. If the user doesn't have enough stamina, the action will be canceled (ability not used). This is a one-time use when the player starts to use the ability.
 
@@ -35,3 +37,5 @@ Increases the player's maximum amount of stamina while using the ability. Maximu
 
 ### `INCREASE_RECHARGE` Effect
 Increases the rate at which the user's stamina is restored. The recharge rate is returned to what it was before using the ability when the ability ends.
+
+***
